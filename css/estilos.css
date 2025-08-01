@@ -363,6 +363,7 @@ form {
 
 /*FOOTER*/
 #footer-contenido {
+  margin-bottom: 0; /*acrecentei*/
   display: flex;
   flex-direction: row;
   align-items: center;

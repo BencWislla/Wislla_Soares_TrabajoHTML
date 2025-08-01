@@ -19,7 +19,7 @@
 <body>
   <header>
     <div class="header-left">
-      <img src="../img/freepik_assistant_1753783400266.png" alt="Logotipo da Escuela" class="logoEscuela">
+      <img src="../img/freepik_assistant_1753783400266.png" width="1024" height="1024" alt="Logotipo da Escuela" class="logoEscuela">
       <h1>Ponte en contacto con nosotros: </h1>
     </div>
 
@@ -38,20 +38,17 @@
     <form>
       <h3>Información Necesaria:</h3>
       <label for="nome">Nome:
-        <input type="text" id="nome" name="nome" placeholder="Nombre y Apellido" required>
+        <input type="text" id="nome" name="nome" pattern="^[A-Za-zÀ-ÿ]+(\s[A-Za-zÀ-ÿ]+)+$" placeholder="Nombre y Apellido" required>
       </label>
       <label for="email">Email:
-        <input type="email" id="email" name="email" placeholder="contacto@conectTECH.es" required>
+        <input type="email" id="email" name="email"  pattern="^[^@\s]+@[^@\s]+\.[^@\s]+$" placeholder="contacto@conectTECH.es" required>
       </label>
       <label for="telefone">Telefone:
-        <input type="tel" id="telefone" name="telefono" pattern="(\+34\s?)?[6|7|9]\d{8}"
-          placeholder="Ejemplo: +34 612345678" required>
+        <input type="tel" id="telefone" name="telefono" pattern="(\+34\s?)?[679]\d{8}" placeholder="Ejemplo: +34 612345678" required>
       </label>
       <label for="informacion">¿Qué curso deseas? ¿Necesitas más información?</label>
       <textarea id="informacion" name="informacion" rows="5" cols="40"
-        placeholder="Escriba su pedido, y no se preocupe, nos pondremos en contacto en instantes..."
-        required></textarea>
-
+        placeholder="Escriba su pedido, y no se preocupe, nos pondremos en contacto en instantes..." required></textarea>
       <label>
         <input type="checkbox" name="privacidad" required>
         Acepto la Política de privacidad
