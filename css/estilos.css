@@ -1,0 +1,434 @@
+/*Estructura de la página*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* max-width: 100%; */
+}
+
+body {
+  color: white;
+  background-image: linear-gradient(to bottom, rgba(23, 23, 65, 0.858), rgba(114, 89, 154, 0.516), #475076 44%, rgba(141, 85, 167, 0.635));
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* max-width: 100%; */
+}
+
+header {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 2rem;
+  background-image: url("../img/banner5.jpg");
+  background-position: center 28%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* width: 100%;
+  height: 100%; */
+
+  -webkit-mask-image: linear-gradient(to bottom,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 90%,
+      rgba(0, 0, 0, 0.5) 80%,
+      rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 70%,
+      rgba(0, 0, 0, 0.5) 80%,
+      rgba(0, 0, 0, 0) 100%);
+
+
+  mask-size: 100% 100%;
+  mask-clip: border-box;
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-clip: border-box;
+  mask-mode: alpha;
+}
+
+
+header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: white;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+
+.logoEscuela {
+  height: 70px;
+  width: 70px;
+  border-bottom-left-radius: 10px;
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/*CSS pagina principal index.html*/
+
+
+.navegacion li a[aria-current="page"] {
+  color: #bb3afc;
+  font-weight: bold;
+  padding-bottom: 2px;
+}
+
+nav .navegacion li a {
+  color: white;
+  text-decoration: none;
+  font-weight: normal;
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+nav .navegacion {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 2.5rem;
+}
+
+
+#quemSomos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 5rem 15rem;
+  gap: 20px;
+
+}
+
+#quemSomos h2 {
+  font-size: 1.5rem;
+}
+
+#quemSomos p {
+  font-size: 1rem;
+}
+
+#quemSomos a {
+  color: #bb3afc;
+  text-decoration: none;
+}
+
+/*Información sobre algunos cursos en la primera página*/
+#cursos-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#cursos-section a {
+  text-decoration: none;
+  color: white;
+}
+
+#cursos-section,
+ul,
+li:hover {
+
+  transform: translateY(-10px);
+  opacity: 1;
+  cursor: pointer;
+}
+
+
+#cursos-section ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+
+}
+
+#cursos-section ul li {
+  width: 15.625rem;
+  background-color: #110f17e8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  border-radius: 20px;
+  opacity: 1;
+  transition: all 0.3s ease-in;
+}
+
+.curso-web {
+  width: 100%;
+  height: 10rem;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+#cursos-section li p {
+  font-size: .75rem;
+  font-weight: 500;
+  padding: .9375rem;
+
+}
+
+/*Comentarios de alumnos*/
+
+
+#todos-los-comentarios {
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#todos-los-comentarios h2 {
+  margin-top: 8.125rem;
+  margin-bottom: 1.875rem;
+  font-size: 1rem;
+  background-color: #110f172b;
+  padding: 5px;
+  border-bottom-left-radius: 6px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  text-align: center;
+
+}
+
+.comentarios {
+  display: flex;
+  flex-direction: row;
+  gap: 1.25rem;
+
+}
+
+.comentario-text {
+  width: 12.5rem;
+  height: 6.25rem;
+  background-color: #110f17e8;
+  padding: 2rem;
+  font-size: .75rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  border-top-left-radius: 90px;
+  border-top-right-radius: 90px;
+  border-bottom-right-radius: 90px;
+}
+
+
+
+/*CSS portflolio.html*/
+
+/*Sobre nuestros cursos */
+
+
+.tipos-cursos img {
+  width: 15.625rem;
+  height: 9.375rem;
+
+}
+
+.padre-cursos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  margin-top: 6.25rem;
+  margin-bottom: 7.5rem;
+}
+
+.curso {
+  font-size: 12px;
+  height: 15.625rem;
+  width: 15.625rem;
+  list-style: none;
+  background-color: #110f17e8;
+  border-radius: 10px;
+  text-align: center;
+  margin: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+
+
+
+.img-cursos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+
+}
+
+.tipos-cursos {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .9375rem;
+  width: 70%;
+
+}
+
+
+/*FORMULARIO presupuesto.html*/
+
+.mainsomos {
+  flex: 1;
+
+}
+
+
+#mainSomos {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+  margin-top: 70px;
+}
+
+form {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(146, 121, 213, 0.329);
+  border: 1px solid rgba(105, 105, 105, 0.74);
+  border-radius: 20px;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+/*Contactos de la Empresa contacto.html*/
+
+#ubicacion {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 50px;
+  margin-bottom: 50px;
+
+}
+
+
+
+#ubicacion .img-ubicacion {
+  width: 25rem;
+  height: 25rem;
+  margin-top: 10px;
+}
+
+.datos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+
+
+
+/*FOOTER*/
+#footer-contenido {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #171717;
+  justify-content: space-around;
+  font-size: .75rem;
+  padding: 10px 20px;
+  position: relative;
+  bottom: 0;
+  /* width: 100%; */
+  margin: auto;
+  /* height: 100%; */
+}
+
+#footer-contenido ul li {
+  list-style: none;
+
+}
+
+#footer-contenido ul {
+  display: flex;
+  gap: 1.25rem;
+
+}
+
+.footer-left {
+  display: flex;
+  gap: 0px;
+}
+
+.footer-redesSociales .fab {
+  font-size: 1rem;
+  color: #3969c9;
+
+}
+
+.footer-redesSociales {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 50px;
+
+}
+
+.footer-center ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  text-align: center;
+
+}
+
+.footer-rigth a,
+.footer-rigth p {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-evenly;
+
+}
+
+.check-menu {
+  display: none;
+}
+
+.label-check {
+  display: none;
+
+}
